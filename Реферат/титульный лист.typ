@@ -57,7 +57,7 @@
                             columns: (auto, 6cm, 2cm, 5cm),
     align: left,
         [Руководитель], [], [], supervisor-name,
-    [Студент], group + ", 152650266", [], student1,
+    [Студенты], group + ", 152650266", [], student1,
     [], group + ", 152650648", [], student2,
     [], group + ", 152651218", [], student3,
     [], group + ", 152646441", [], student4,
