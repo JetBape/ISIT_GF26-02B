@@ -1,1 +1,19 @@
+Список принятых сокращений
+API (Application Programming Interface) — программный интерфейс приложения. 
+AR (Augmented Reality) — дополненная реальность.
+CAD (Computer-Aided Design) — система автоматизированного проектирования (САПР).
+DoF (Degrees of Freedom) — степени свободы отслеживания положения и ориентации в пространстве (3DoF, 6DoF).
+FPS (Frames Per Second) — количество кадров в секунду.
+glTF (GL Transmission Format) — открытый стандартный формат передачи трёхмерных сцен и моделей.
+HMD (Head-Mounted Display) — наголовный дисплей (VR-шлем или AR-очки).
+IMU (Inertial Measurement Unit) — инерциальный измерительный блок (акселерометр, гироскоп, магнитометр).
+LOD (Level of Detail) — уровень детализации 3D-моделей в зависимости от расстояния до камеры.
+MR (Mixed Reality) — смешанная реальность.
+OpenUSD (Universal Scene Description) — открытый фреймворк и формат описания сложных 3D-сцен.
+PBR (Physically Based Rendering) — физически корректный рендеринг материалов.
+SDK (Software Development Kit) — комплект средств разработки программного обеспечения.
+SLAM (Simultaneous Localization and Mapping) — метод одновременной локализации и построения карты пространства.
+VR (Virtual Reality) — виртуальная реальность.
+WebXR — веб-стандарт для доступа к устройствам виртуальной и дополненной реальности через браузер.
+XR (Extended Reality) — обобщающий термин для технологий VR, AR и MR.
 
